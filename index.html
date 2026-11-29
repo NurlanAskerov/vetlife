@@ -368,6 +368,16 @@
       .mobile-nav a { font-size: 14px; font-weight: 700; color: var(--muted); padding: 12px 18px; border-radius: 999px; transition: 0.2s; }
       .mobile-nav a.active, .mobile-nav a:active { background: var(--primary-dark); color: white; }
     }
+  
+    /* Keep complete portraits visible on every screen. */
+    .slider-container { height: clamp(340px, 42vw, 520px); background: #f4eeeb; }
+    .slider-track img { object-fit: contain; object-position: center; }
+    .team-photo { height: auto; aspect-ratio: 3 / 4; object-fit: contain; object-position: center; display: block; background: #f4eeeb; }
+    @media (max-width: 768px) {
+      .slider-container { height: auto; aspect-ratio: 3 / 4; }
+      .slider-track { position: absolute; inset: 0; }
+      .team-photo { max-height: 520px; }
+    }
   </style>
 </head>
 <body>
